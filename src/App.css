@@ -1,0 +1,39 @@
+/* 전체 화면을 가로(Flex)로 꽉 차게 배치합니다. */
+.container {
+  display: flex;
+  height: 100vh; /* 화면 높이 100% 사용 */
+  margin: 0;
+}
+
+/* 좌측 사이드바 디자인 */
+.sidebar {
+  width: 200px; /* 기본 너비 */
+  background-color: white;
+  color: white;
+  transition: width 0.3s ease; /* 너비가 변할 때 부드러운 애니메이션 효과 */
+  overflow: hidden; /* 영역이 좁아지면 내부 글자를 숨김 */
+}
+
+/* 사이드바가 닫혔을 때의 디자인 */
+.sidebar.closed {
+  width: 0;
+}
+
+/* 사이드바 내부 메뉴 목록 */
+.sidebar ul {
+  list-style: none;
+  padding: 20px;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+/* 우측 메인 컨텐츠 영역 */
+.main-content {
+  flex: 1; /* 사이드바가 차지하고 남은 우측 공간을 모두 차지함 */
+  padding: 20px;
+  background-color: #f8f9fa;
+}
